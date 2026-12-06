@@ -1,6 +1,6 @@
 {
   "account": "HR-Presents",
-  "updated_at": "2026-12-05 20:41 UTC",
+  "updated_at": "2026-12-06 07:48 UTC",
   "profile": {
     "login": "HR-Presents",
     "followers": 3,
@@ -59,34 +59,6 @@
   "contributions": {
     "total": 1130,
     "daily": [
-      {
-        "date": "2025-11-30",
-        "count": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0
@@ -1542,6 +1514,10 @@
       {
         "date": "2026-12-05",
         "count": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
       }
     ],
     "source": "GitHub GraphQL contributionCalendar"
@@ -1745,7 +1721,7 @@
         "state": "uploaded",
         "size": 13541370,
         "digest": "sha256:c990cad35e11c03f550181b1a435d524353116a7afdc113267e5af18e262cf0b",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2026-10-05T13:10:54Z",
         "updated_at": "2026-10-05T13:10:55Z",
         "browser_download_url": "https://github.com/HR-Presents/AegisLog/releases/download/v2.1.17/AegisLog-v2.1.17-Windows.zip"
@@ -1817,7 +1793,7 @@
         "state": "uploaded",
         "size": 13762591,
         "digest": "sha256:4f22fb571cd47935c24e8a8ce7a3089f35caf8f715aefdac3454483a4f21d22f",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-10-05T13:10:54Z",
         "updated_at": "2026-10-05T13:10:55Z",
         "browser_download_url": "https://github.com/HR-Presents/AegisLog/releases/download/v2.1.17/AegisLog.exe"
