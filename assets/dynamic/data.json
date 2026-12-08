@@ -1,11 +1,11 @@
 {
   "account": "HR-Presents",
-  "updated_at": "2026-12-08 02:17 UTC",
+  "updated_at": "2026-12-08 18:46 UTC",
   "profile": {
     "login": "HR-Presents",
     "followers": 3,
     "following": 2,
-    "public_repos": 5
+    "public_repos": 6
   },
   "repos": [
     {
@@ -45,6 +45,15 @@
       "fork": false
     },
     {
+      "full_name": "HR-Presents/PRIMUS",
+      "html_url": "https://github.com/HR-Presents/PRIMUS",
+      "description": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "language": null,
+      "fork": false
+    },
+    {
       "full_name": "HR-Presents/Unicron",
       "html_url": "https://github.com/HR-Presents/Unicron",
       "description": null,
@@ -55,18 +64,19 @@
     }
   ],
   "languages": {
-    "Python": 1943956,
+    "Python": 2271132,
     "JavaScript": 131165,
-    "PowerShell": 7530,
+    "PowerShell": 10851,
     "Shell": 6693,
     "Batchfile": 4060,
     "Makefile": 220,
+    "HTML": 45515,
+    "Inno Setup": 4619,
     "TypeScript": 68797,
-    "CSS": 44592,
-    "HTML": 17240
+    "CSS": 44592
   },
   "contributions": {
-    "total": 1132,
+    "total": 1134,
     "daily": [
       {
         "date": "2025-12-07",
@@ -1534,7 +1544,7 @@
       },
       {
         "date": "2026-12-08",
-        "count": 1
+        "count": 3
       }
     ],
     "source": "GitHub GraphQL contributionCalendar"
