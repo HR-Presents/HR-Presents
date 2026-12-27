@@ -1,6 +1,6 @@
 {
   "account": "HR-Presents",
-  "updated_at": "2026-12-27 05:59 UTC",
+  "updated_at": "2026-12-27 13:38 UTC",
   "profile": {
     "login": "HR-Presents",
     "followers": 3,
@@ -74,10 +74,10 @@
     {
       "full_name": "HR-Presents/SYNAPSE",
       "html_url": "https://github.com/HR-Presents/SYNAPSE",
-      "description": null,
+      "description": "Local-first adaptive educational intelligence platform featuring personalized learning pathways, knowledge graphs, AI tutoring and verified mastery.",
       "stargazers_count": 0,
       "forks_count": 0,
-      "language": null,
+      "language": "TypeScript",
       "fork": false
     },
     {
@@ -91,22 +91,22 @@
     }
   ],
   "languages": {
-    "Python": 14492720,
-    "JavaScript": 140581,
-    "PowerShell": 49028,
-    "Shell": 83807,
-    "Batchfile": 4378,
+    "Python": 14883623,
+    "JavaScript": 141172,
+    "PowerShell": 49285,
+    "Shell": 84107,
+    "Batchfile": 4705,
     "Makefile": 706,
-    "HTML": 947103,
+    "HTML": 947644,
     "Inno Setup": 4619,
-    "TypeScript": 1030809,
-    "CSS": 100786,
+    "TypeScript": 1661243,
+    "CSS": 235950,
     "Rust": 1104132,
-    "NSIS": 4027,
+    "NSIS": 8490,
     "Dockerfile": 3943
   },
   "contributions": {
-    "total": 1149,
+    "total": 1221,
     "daily": [
       {
         "date": "2025-12-28",
@@ -1514,19 +1514,19 @@
       },
       {
         "date": "2026-12-14",
-        "count": 2
+        "count": 14
       },
       {
         "date": "2026-12-15",
-        "count": 0
+        "count": 21
       },
       {
         "date": "2026-12-16",
-        "count": 6
+        "count": 9
       },
       {
         "date": "2026-12-17",
-        "count": 3
+        "count": 5
       },
       {
         "date": "2026-12-18",
@@ -1542,11 +1542,11 @@
       },
       {
         "date": "2026-12-21",
-        "count": 1
+        "count": 19
       },
       {
         "date": "2026-12-22",
-        "count": 0
+        "count": 3
       },
       {
         "date": "2026-12-23",
@@ -1566,7 +1566,7 @@
       },
       {
         "date": "2026-12-27",
-        "count": 0
+        "count": 13
       }
     ],
     "source": "GitHub GraphQL contributionCalendar"
